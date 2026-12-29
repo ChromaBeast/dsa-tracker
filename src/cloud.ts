@@ -3,8 +3,8 @@ import { CloudConfig, EncryptedPayload, LocalStorageState, ProgressData, UserAut
 
 const URL_KEY = "dsa_upstash_url";
 const TOKEN_KEY = "dsa_upstash_token";
-const DEFAULT_URL = "https://notable-lemming-203251.upstash.io";
-const DEFAULT_TOKEN = "gQAAAAAAAxnzAQIgcDI2YzFhNTIwZWQ1MGI0MWY3OWM3OGVjZWVhYjUxNDQ4MQ";
+const DEFAULT_URL = "";
+const DEFAULT_TOKEN = "";
 
 export function getCloudConfig(): CloudConfig | null {
   const storedUrl = localStorage.getItem(URL_KEY);

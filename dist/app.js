@@ -68,8 +68,8 @@ async function encryptProgress(data, password) {
 // src/cloud.ts
 var URL_KEY = "dsa_upstash_url";
 var TOKEN_KEY = "dsa_upstash_token";
-var DEFAULT_URL = "https://notable-lemming-203251.upstash.io";
-var DEFAULT_TOKEN = "gQAAAAAAAxnzAQIgcDI2YzFhNTIwZWQ1MGI0MWY3OWM3OGVjZWVhYjUxNDQ4MQ";
+var DEFAULT_URL = "";
+var DEFAULT_TOKEN = "";
 function getCloudConfig() {
   const storedUrl = localStorage.getItem(URL_KEY);
   const storedToken = localStorage.getItem(TOKEN_KEY);
